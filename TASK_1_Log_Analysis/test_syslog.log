@@ -1,0 +1,6 @@
+Oct 10 08:32:01 mon-pc systemd: system started successfully
+Oct 10 09:15:22 mon-pc sshd: Failed password for invalid user admin
+Oct 10 10:04:33 mon-pc kernel: WARNING: memory usage high
+Oct 10 11:22:10 mon-pc nginx: CRITICAL error connection timeout
+Oct 10 12:00:00 mon-pc cron: running daily backup
+Oct 10 14:45:12 mon-pc app: fail to load config file
