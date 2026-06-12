@@ -1,0 +1,16 @@
+myhostname = mail.local.office
+mydomain = local.office
+myorigin = $mydomain
+inet_interfaces = all
+inet_protocols = ipv4
+mydestination = $myhostname, localhost.$mydomain, localhost, $mydomain
+
+# Limite de la taille des pièces jointes à 10MB
+message_size_limit = 10485760
+
+# Configuration des alias
+alias_maps = hash:/etc/aliases
+alias_database = hash:/etc/aliases
+
+home_mailbox = Maildir/
+smtpd_banner = $myhostname ESMTP Postfix (Local Office)
